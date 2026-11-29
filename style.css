@@ -108,3 +108,41 @@ main h2 {
 .hidden {
   display: none;
 }
+
+.countdown-section {
+  margin-top: 70px;
+  padding: 30px 10px;
+  border-top: 1px solid #b99a5a;
+  color: #e7c77e;
+}
+
+.countdown-section h2 {
+  font-size: 18px;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.countdown div {
+  border: 1px solid #b99a5a;
+  padding: 12px 3px;
+}
+
+.countdown span {
+  display: block;
+  font-size: 25px;
+}
+
+.countdown small {
+  font-size: 9px;
+}
+
+.countdown-section p {
+  margin-top: 20px;
+  font-size: 14px;
+}
