@@ -1,0 +1,110 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: #f5e5bd;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+.welcome-screen {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 22px;
+  background:
+    radial-gradient(circle, #292016, #080808 70%);
+}
+
+.gold-frame {
+  width: 100%;
+  max-width: 450px;
+  min-height: 80vh;
+  border: 1px solid #c6a45c;
+  outline: 1px solid #80632e;
+  outline-offset: 7px;
+  padding: 55px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+.small-heading {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #c9a75e;
+}
+
+.ornament {
+  font-size: 35px;
+  color: #e5c47d;
+}
+
+h1 {
+  font-size: 43px;
+  font-weight: normal;
+  font-style: italic;
+  color: #e7c77e;
+}
+
+.subtitle {
+  color: #d3c3a0;
+  font-size: 14px;
+}
+
+.names {
+  font-size: 24px;
+  letter-spacing: 3px;
+  color: #fff0ce;
+}
+
+.names span {
+  color: #d9b66c;
+}
+
+.date {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #d9b66c;
+}
+
+button {
+  background: transparent;
+  border: 1px solid #d7b56b;
+  color: #e8ca8a;
+  padding: 15px 25px;
+  font-size: 13px;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+button:active {
+  background: #c6a45c;
+  color: #080808;
+}
+
+.malayalam {
+  color: #d7b56b;
+  font-size: 16px;
+}
+
+main {
+  padding: 60px 20px;
+  line-height: 2;
+}
+
+main h2 {
+  color: #e7c77e;
+}
+
+.hidden {
+  display: none;
+}
